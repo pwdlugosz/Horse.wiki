@@ -1,0 +1,7 @@
+Within Horse, the 'DataSet' super class represents a readable and writable data structure. 'RecordSet' and 'Table' both inherit this class. 'DataSet' defines several important pieces of information, including the data schema, the location on disk of data, the maximum record size, and whether or not the data is sorted. It also defines several important methods to support reading, writing, and sorting.
+
+RecordSets have a finite size, and must be able to fit into memory. Behind each record set is a list of records. Opening a data reader will traverse each record in the list. Opening a writer will allow insertion at the end of the list until the list fills up. Sorting is done using the native Array.Sort method.
+
+Tables are really a series of chunks (in memory data sets) that can be saved to disk. Either the user or Horse will define the maximum number of records within each chunk. When reading data from a table, Horse will buffer a chunk, perform whatever action the user is requesting, then move onto the next chunk. When writing to a table, each chunk is filled, it is saved to disk and a new chunk is spawned. To sort a table, Horse first buffers and sorts each chunk, then does an N-way merge sort between each chunk.
+
+Both tables and RecordSets support other data methods such as random shuffles, reversing the data, printing the contents, and removing duplicates.
