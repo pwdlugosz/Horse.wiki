@@ -25,3 +25,5 @@ Binary:
 * ??: is null operator; A ?? B, returns A if A is not null, returns B otherwise
 * ?: logical if operator; A == B ? 100, would yield 100 if A equals B, null otherwise; A == B ? 100 : 200, yields 200 instead of null if A and B are not equal
 * CASE: SQL-like cast statement; only supports CASE WHEN expression THEN expression; does not support CASE expression WHEN expression THEN expression.
+
+To test this out, use the DECLARE command to create some variables:
