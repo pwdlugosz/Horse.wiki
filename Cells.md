@@ -15,15 +15,15 @@ Below is a description of the memory layout:
 * B0-B1: Offsets 2-9: one byte each; used for data serialization
 
 Clearly keeping tabs on the data affinity is important. Consider the following example:
-Cell c = Log(999); // You'd expect this to be a double
-long l = c.INT; // this value is garbage
+* Cell c = Log(999); // You'd expect this to be a double
+* long l = c.INT; // this value is garbage
 
 The cell type in C# offers direct internal access to the variables mentioned above. This is only to support performance critical methods (like operator overloading). The cell type offers 'safe' access to each type. For example:
-Cell c = Log(999);
-long l_unsafe = c.INT; // garbage
-long l_safe = c.ValueINT; // returns (long)c.DOUBLE
-string s_safe = c.ValueSTRING; // returns c.DOUBLE.ToString();
-DateTime t_safe = c.ValueDATE; // returns DateTime.MinValue();
-Byte[] b_safe = c.ValueBLOB; // returns BitConverter.GetBytes(c.DOUBLE);
+* Cell c = Log(999);
+* long l_unsafe = c.INT; // garbage
+* long l_safe = c.ValueINT; // returns (long)c.DOUBLE
+* string s_safe = c.ValueSTRING; // returns c.DOUBLE.ToString();
+* DateTime t_safe = c.ValueDATE; // returns DateTime.MinValue();
+* Byte[] b_safe = c.ValueBLOB; // returns BitConverter.GetBytes(c.DOUBLE);
 
 
