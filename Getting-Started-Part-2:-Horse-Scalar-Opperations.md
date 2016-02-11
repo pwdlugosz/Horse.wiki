@@ -1,8 +1,10 @@
 The following are Horse's current scalar operations (in order of precedence, omit semi colon in list):
+
 Unary:
 * +: turns an expression positive; +(1 - 10) = 9
 * -: turns an expression negative;  -(10 - 1) = -9
 * !: negates an expression; !(TRUE AND FALSE) = TRUE
+
 Binary:
 * ^: power; 2 ^ 8 = 256
 * *: multiply; 2 * 10 = 20
@@ -17,10 +19,12 @@ Binary:
 * <=: less than or equal to; 4 <= 10 = true
 * ==: equals; 4 == 10 = false
 * !=: not equals; 4 != 7 = false
-* IS NULL: checks if null; (4 IS NULL) = false, (3 / 0 IS NULL) = true
 * AND: logical and; TRUE AND FALSE = false
 * OR: logical or; TRUE OR FALSE = true
 * XOR: logical xor; TRUE XOR FALSE = true, TRUE XOR TRUE = false
+
+Other Operands:
+* IS NULL: checks if null; (4 IS NULL) = false, (3 / 0 IS NULL) = true
 * ->: casts a variable to another type; A -> INT, B -> BOOL, C -> BLOB.16, D -> STRING.16
 * ??: is null operator; A ?? B, returns A if A is not null, returns B otherwise
 * ?: logical if operator; A == B ? 100, would yield 100 if A equals B, null otherwise; A == B ? 100 : 200, yields 200 instead of null if A and B are not equal
