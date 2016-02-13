@@ -8,3 +8,9 @@ In Horse, in memory objects are 'declared' using the DECLARE keyword, and static
 Scalars
 
 ***
+Scalars are declared like in memory tables. Scalars disappear after Horse finishes running. When declaring scalars, the user can initialize with an expression. Scalars names must begin with a character, but can contain numbers.
+
+Matrices
+
+***
+Matrices act just like scalars. Matrix elements can be assigned values and can be accessed and used in scalar expressions. Matrix values also allow mathematical operations. 
