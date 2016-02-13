@@ -33,12 +33,19 @@ Other Operands:
 To test this out, use the DECLARE command to create some variables:
 
 DECLARE;
+
 SCALAR_BOOL AS BOOL = TRUE XOR FALSE;
+
 SCALAR_INT AS INT = (10 - 4) / 3 * (12 + 4);
+
 SCALAR_DOUBLE AS DOUBLE = LOG(1D + EXP(4D));
+
 SCALAR_DATE AS DATE = DATE_BUILD(2014,1,1);
+
 SCALAR_BLOB AS BLOB = SHA1('PASSWORD' -> BLOB);
+
 SCALAR_STRING AS STRING = 'THE QUICK BROWN ' + 'FOX JUMPS OVER ' + 'THE LAZY DOG';
+
 %;
 
 PRINT 
